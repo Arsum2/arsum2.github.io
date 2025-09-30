@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Editor App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #00ff88;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+        .subtitle {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .btn {
+            background: #00ff88;
+            color: #1a1a1a;
+            border: none;
+            padding: 18px 35px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            margin: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            width: 250px;
+        }
+        .btn:hover {
+            background: #00cc6a;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 255, 136, 0.4);
+        }
+        .features {
+            margin: 40px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+        .feature {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .success-msg {
+            background: rgba(0, 255, 136, 0.2);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 30px;
+            border-left: 5px solid #00ff88;
+            font-size: 1.1em;
+        }
+        .logo {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🎬</div>
+        <h1>VIDEO EDITOR APP</h1>
+        <p class="subtitle">Aplikasi Video Editor Profesional - Gratis & Unlimited</p>
+        
+        <div>
+            <button class="btn" onclick="startEditing()">🎥 Mulai Edit Video</button>
+            <button class="btn" onclick="uploadVideo()">📤 Upload Video</button>
+        </div>
+
+        <div class="features">
+            <div class="feature">✂️ Potong & Trim</div>
+            <div class="feature">🎵 Audio & Musik</div>
+            <div class="feature">📝 Teks & Subtitle</div>
+            <div class="feature">🎨 Filter & Efek</div>
+            <div class="feature">🚀 Export HD</div>
+            <div class="feature">💧 No Watermark</div>
+        </div>
+
+        <div class="success-msg">
+            <strong>🎉 BERHASIL! APLIKASI ONLINE!</strong><br>
+            Aplikasi video editor gratis sudah live dan siap digunakan!
+        </div>
+    </div>
+
+    <script>
+        function startEditing() {
+            alert('🎬 Fitur Edit Video akan segera aktif!\nFitur lengkap sedang dalam pengembangan.');
+        }
+        
+        function uploadVideo() {
+            alert('📤 Fitur Upload Video akan segera aktif!\nKamu akan bisa upload dan edit video langsung di browser.');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.btn');
+            buttons.forEach(btn => {
+                btn.addEventListener('mouseover', function() {
+                    this.style.transform = 'translateY(-3px) scale(1.05)';
+                });
+                btn.addEventListener('mouseout', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
